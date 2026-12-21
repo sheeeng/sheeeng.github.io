@@ -42,7 +42,7 @@ jobs:
         # Outputs to the './_site' directory by default.
         env:
           JEKYLL_ENV: production
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         # Automatically uploads an artifact from the './_site' directory by default
 
   deploy:
